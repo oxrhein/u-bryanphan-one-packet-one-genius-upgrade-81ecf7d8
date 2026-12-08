@@ -4,9 +4,9 @@ Toast the dry noodle block in sesame oil until the edges blister and crackle, th
 
 One real upgrade for a packet of instant noodles: a hot pan, a spoon of sesame oil, and the dry block itself — no extra toppings, no egg, no cheese, no chili oil. The toasted edges stay crisp against the silky broth.
 
-[![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/oxrhein)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/oxrhein/score)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/oxrhein/rank)](https://make.fun/competitions/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/oxrhein/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/rank.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/oxrhein/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/reward.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
 ## Run
 
